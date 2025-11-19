@@ -1,4 +1,4 @@
 # apnacollage-demo
 This is my first Git Repository.
 <br>
-Author_Chand Mattu
+Author_Chand(apna collage)
